@@ -22,6 +22,16 @@
 **Everything here is public — browse it, clone it, and run it in your own environment.**
 Each repository carries its own installation and configuration guide.
 
+### Dashboard packs
+
+Importable Grafana dashboards you install against a NetOps data source.
+
+| Project | What it does |
+|---|---|
+| **[grafana-operational-reports](https://github.com/DXNETOPS-FieldDev/grafana-operational-reports)** | The CABI Operational Reports for DX NetOps Spectrum, rebuilt as Grafana dashboards — alarm log, alarm activity by user, alarm count trend and more, with a per-report import guide and a catalog of screenshots. |
+| **[dashboards-flow-1-pack](https://github.com/DXNETOPS-FieldDev/dashboards-flow-1-pack)** | First-generation flow and conversation dashboards for DX NetOps Performance Center, queried live through PC's OData4 API with no ingestion or caching layer in between. |
+| **[dashboard-ncm-pack](https://github.com/DXNETOPS-FieldDev/dashboard-ncm-pack)** | Network Configuration Management dashboards for DX NetOps NCM — compliance, devices, events, jobs, policies, standards and tests — queried live from the NCM REST API. |
+
 ### App Views (Performance Center)
 
 Interactive apps that run inside the NetOps Performance Center portal and use its own
@@ -32,16 +42,6 @@ services — no separate backend to stand up.
 | **[WeatherMap](https://github.com/DXNETOPS-FieldDev/WeatherMap)** | Puts the network on a map — devices, SD-WAN tunnels, AppNeta paths, Spectrum alarms, weather and power-grid events in one geographic view, so an operator can see *where* something is going wrong at a glance. |
 | **[ThresholdReport](https://github.com/DXNETOPS-FieldDev/ThresholdReport)** | A searchable view of every DX NetOps Performance Management threshold profile, its event rules, and the devices each rule applies to — including rules whose devices have no polled items, which the standard DA UI does not surface. CSV export. |
 | **[Device-Geo-Editor](https://github.com/DXNETOPS-FieldDev/Device-Geo-Editor)** | View and edit the geographic coordinates of managed devices from inside the Portal — address geocoding, a draggable map pin, and a one-click write back to the DA REST API. |
-
-### Dashboard packs
-
-Importable Grafana dashboards you install against a NetOps data source.
-
-| Project | What it does |
-|---|---|
-| **[grafana-operational-reports](https://github.com/DXNETOPS-FieldDev/grafana-operational-reports)** | The CABI Operational Reports for DX NetOps Spectrum, rebuilt as Grafana dashboards — alarm log, alarm activity by user, alarm count trend and more, with a per-report import guide and a catalog of screenshots. |
-| **[dashboards-flow-1-pack](https://github.com/DXNETOPS-FieldDev/dashboards-flow-1-pack)** | First-generation flow and conversation dashboards for DX NetOps Performance Center, queried live through PC's OData4 API with no ingestion or caching layer in between. |
-| **[dashboard-ncm-pack](https://github.com/DXNETOPS-FieldDev/dashboard-ncm-pack)** | Network Configuration Management dashboards for DX NetOps NCM — compliance, devices, events, jobs, policies, standards and tests — queried live from the NCM REST API. |
 
 ### Integrations & connectors
 
