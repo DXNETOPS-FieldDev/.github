@@ -1,0 +1,21 @@
+name: Check org profile links
+
+on:
+  schedule:
+    - cron: "0 13 * * 1"   # Mondays 13:00 UTC
+  push:
+    paths: [profile/README.md, scripts/check-profile-links.sh]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check linked repos are public
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: scripts/check-profile-links.sh
