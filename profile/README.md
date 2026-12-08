@@ -7,7 +7,7 @@
 <p align="center">
   Enhancements and customizations for <strong>DX NetOps</strong>, built by the Broadcom field team —
   <br />
-  App Views for the NetOps Portal, Grafana dashboards, and AppNeta integrations.
+  dashboard packs, Performance Center App Views, and integrations &amp; connectors.
 </p>
 
 <p align="center">
@@ -22,9 +22,9 @@
 **Everything here is public — browse it, clone it, and run it in your own environment.**
 Each repository carries its own installation and configuration guide.
 
-### App Views for the DX NetOps Portal
+### App Views (Performance Center)
 
-Self-contained App Views that deploy into the NetOps Portal and run against its own
+Interactive apps that run inside the NetOps Performance Center portal and use its own
 services — no separate backend to stand up.
 
 | Project | What it does |
@@ -33,20 +33,19 @@ services — no separate backend to stand up.
 | **[ThresholdReport](https://github.com/DXNETOPS-FieldDev/ThresholdReport)** | A searchable view of every DX NetOps Performance Management threshold profile, its event rules, and the devices each rule applies to — including rules whose devices have no polled items, which the standard DA UI does not surface. CSV export. |
 | **[Device-Geo-Editor](https://github.com/DXNETOPS-FieldDev/Device-Geo-Editor)** | View and edit the geographic coordinates of managed devices from inside the Portal — address geocoding, a draggable map pin, and a one-click write back to the DA REST API. |
 
-### Grafana dashboards
+### Dashboard packs
 
-Dashboard libraries that query DX NetOps directly, with the tooling used to build and
-install them.
+Importable Grafana dashboards you install against a NetOps data source.
 
 | Project | What it does |
 |---|---|
 | **[grafana-operational-reports](https://github.com/DXNETOPS-FieldDev/grafana-operational-reports)** | The CABI Operational Reports for DX NetOps Spectrum, rebuilt as Grafana dashboards — alarm log, alarm activity by user, alarm count trend and more, with a per-report import guide and a catalog of screenshots. |
-| **[dashboards-flow-1-pack](https://github.com/DXNETOPS-FieldDev/dashboards-flow-1-pack)** | Flow and conversation reporting for DX NetOps Performance Center, queried live through PC's OData4 API with no ingestion or caching layer in between. |
+| **[dashboards-flow-1-pack](https://github.com/DXNETOPS-FieldDev/dashboards-flow-1-pack)** | First-generation flow and conversation dashboards for DX NetOps Performance Center, queried live through PC's OData4 API with no ingestion or caching layer in between. |
 | **[dashboard-ncm-pack](https://github.com/DXNETOPS-FieldDev/dashboard-ncm-pack)** | Network Configuration Management dashboards for DX NetOps NCM — compliance, devices, events, jobs, policies, standards and tests — queried live from the NCM REST API. |
 
-### AppNeta integrations
+### Integrations & connectors
 
-Tools that connect AppNeta alarms to DX NetOps Spectrum and Smarts.
+Software that moves data or alarms between NetOps products and other platforms.
 
 | Project | What it does |
 |---|---|
