@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Verifies the public org profile (profile/README.md):
 #  - FAIL if any linked DXNETOPS-FieldDev repo is not public (or does not exist)
-#  - WARN if a public org repo is not listed on the page
+#  - FAIL if a public org repo is not listed on the page (so a newly public repo gets added)
 set -uo pipefail
 ORG=DXNETOPS-FieldDev
 README="${1:-profile/README.md}"
@@ -20,6 +20,9 @@ done
 
 public=$(gh api --paginate "orgs/$ORG/repos?type=public&per_page=100" --jq '.[]|select(.archived|not)|.name' | grep -v '^\.github$' | sort -u)
 for r in $public; do
-  echo "$linked" | grep -qx "$r" || echo "::warning file=$README::public repo $r is not listed on the profile page"
+  if ! echo "$linked" | grep -qx "$r"; then
+    echo "::error file=$README::public repo $r is not listed on the profile page"
+    fail=1
+  fi
 done
 exit $fail

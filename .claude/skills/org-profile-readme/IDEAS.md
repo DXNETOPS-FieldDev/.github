@@ -14,7 +14,7 @@ Brainstormed while building the current page (2026-09-09). Pick one up, edit `pr
 - [ ] **Roadmap section** — short "what's next" list for visibility into in-progress work (WeatherMap v2, new dashboards, etc.).
 
 - [ ] **Screenshot or GIF per project** — still open, and more valuable now the list is in tables; a thumbnail column would sell each project faster than its sentence.
-- [~] **Auto-refreshed project list via GitHub Action** — *Partly done 2026-12-08: `.github/workflows/check-profile.yml` runs weekly and on README changes, fails if a linked repo is not public, and warns about public repos not listed. It does not regenerate the list.* More valuable now than when it was first floated: the page carries a **Public vs Internal** split, so a repo whose visibility is flipped silently puts it in the wrong section. A scheduled job could regenerate the list *and* assert each entry's visibility still matches the section it sits in.
+- [~] **Auto-refreshed project list via GitHub Action** — *Partly done 2026-12-08: `.github/workflows/check-profile.yml` runs weekly and on README changes, fails if a linked repo is not public, and also fails if a public repo is not listed. It does not regenerate the list.* More valuable now than when it was first floated: the page carries a **Public vs Internal** split, so a repo whose visibility is flipped silently puts it in the wrong section. A scheduled job could regenerate the list *and* assert each entry's visibility still matches the section it sits in.
 
 ## Raised 2026-09-10, needs an owner outside this repo
 
