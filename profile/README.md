@@ -69,6 +69,9 @@ missing a license, open an issue on it and we will clarify the terms.
 **Questions, bugs, or a request?** Open an issue on the relevant repository — that is the
 fastest way to reach the people who built it.
 
+**Part of the team?** Sign in to GitHub as an organization member — this page has a
+member view with project status, roadmap, and onboarding.
+
 ---
 
 <p align="center">
