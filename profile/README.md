@@ -7,21 +7,20 @@
 <p align="center">
   Enhancements and customizations for <strong>DX NetOps</strong>, built by the Broadcom field team —
   <br />
-  App Views for the NetOps Portal, Grafana dashboards, and operational utilities.
+  App Views for the NetOps Portal, Grafana dashboards, and AppNeta integrations.
 </p>
 
 <p align="center">
-  <a href="#public-projects">Public projects</a> ·
-  <a href="#internal-projects">Internal projects</a> ·
+  <a href="#projects">Projects</a> ·
   <a href="#using-these-projects">Using these projects</a>
 </p>
 
 ---
 
-## Public projects
+## Projects
 
-**Everything in this section is public — browse it, clone it, and run it in your own
-environment.** Each repository carries its own installation and configuration guide.
+**Everything here is public — browse it, clone it, and run it in your own environment.**
+Each repository carries its own installation and configuration guide.
 
 ### App Views for the DX NetOps Portal
 
@@ -36,28 +35,24 @@ services — no separate backend to stand up.
 
 ### Grafana dashboards
 
-Dashboard libraries that query DX NetOps directly, with the generators and deployment
-tooling used to build and install them.
+Dashboard libraries that query DX NetOps directly, with the tooling used to build and
+install them.
 
 | Project | What it does |
 |---|---|
 | **[grafana-operational-reports](https://github.com/DXNETOPS-FieldDev/grafana-operational-reports)** | The CABI Operational Reports for DX NetOps Spectrum, rebuilt as Grafana dashboards — alarm log, alarm activity by user, alarm count trend and more, with a per-report import guide and a catalog of screenshots. |
-| **[grafana-netops-flow-reports](https://github.com/DXNETOPS-FieldDev/grafana-netops-flow-reports)** | Flow and conversation reporting for DX NetOps Performance Center, queried live through PC's OData4 API with no ingestion or caching layer in between. Ships the Python generators that build the dashboard JSON. |
+| **[dashboards-flow-1-pack](https://github.com/DXNETOPS-FieldDev/dashboards-flow-1-pack)** | Flow and conversation reporting for DX NetOps Performance Center, queried live through PC's OData4 API with no ingestion or caching layer in between. |
+| **[dashboard-ncm-pack](https://github.com/DXNETOPS-FieldDev/dashboard-ncm-pack)** | Network Configuration Management dashboards for DX NetOps NCM — compliance, devices, events, jobs, policies, standards and tests — queried live from the NCM REST API. |
 
----
+### AppNeta integrations
 
-## Internal projects
+Tools that connect AppNeta alarms to DX NetOps Spectrum and Smarts.
 
-These are **maintained by the Broadcom field team and are not publicly cloneable.** They
-are listed here so it is clear what exists; if one of them is relevant to your
-environment, get in touch and we will tell you where it stands.
-
-| Project | What it does | Access |
-|---|---|---|
-| **netops-dashboard-studio** | Self-service Grafana dashboards for DX NetOps: describe a monitoring or troubleshooting need in plain language and get a live dashboard assembled from measured inventory. Also curates dashboards contributed by field SEs onto a shared demo estate. | On request |
-
-<!-- Add further internal projects here, same three columns. Keep the "Access" column
-     honest -- "On request" means someone will actually answer. -->
+| Project | What it does |
+|---|---|
+| **[appneta-ia-bridge](https://github.com/DXNETOPS-FieldDev/appneta-ia-bridge)** | Bridges AppNeta Intelligent Alarms into Spectrum/Smarts as SNMP traps. |
+| **[generate-connector-gui](https://github.com/DXNETOPS-FieldDev/generate-connector-gui)** | A browser-based generator for AppNeta alarm connectors, packaged as a Docker container. |
+| **[generate-connector-cli](https://github.com/DXNETOPS-FieldDev/generate-connector-cli)** | Generates AppNeta alarm connector JSON from a TOML configuration file. |
 
 ---
 
