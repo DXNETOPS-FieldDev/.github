@@ -11,7 +11,7 @@ Brainstormed while building the current page (2026-09-09). Pick one up, edit `pr
 - [ ] **Auto-refreshed project list via GitHub Action** — a scheduled workflow that regenerates the project list from the GitHub API (name + description) so it can't silently go stale when a repo is renamed or a new one is added.
 - [ ] **Turn on Discussions** — surfaced by GitHub's own onboarding panel; could host Q&A instead of issues for cross-project questions.
 - [ ] **Social preview image** — set a custom og:image for the org (Settings → social preview) so links shared in Slack/Teams show something branded instead of the default avatar crop.
-- [ ] **Roadmap section** — short "what's next" list for visibility into in-progress work (WeatherMap v2, new dashboards, etc.).
+- [x] **Roadmap section** — short "what's next" list for visibility into in-progress work (WeatherMap v2, new dashboards, etc.). **Done:** 2026-12-08 — on the member-only page in `.github-private` (kept off the public page).
 
 - [ ] **Screenshot or GIF per project** — still open, and more valuable now the list is in tables; a thumbnail column would sell each project faster than its sentence.
 - [~] **Auto-refreshed project list via GitHub Action** — *Partly done 2026-12-08: `.github/workflows/check-profile.yml` runs weekly and on README changes, fails if a linked repo is not public, and also fails if a public repo is not listed. It does not regenerate the list.* More valuable now than when it was first floated: the page carries a **Public vs Internal** split, so a repo whose visibility is flipped silently puts it in the wrong section. A scheduled job could regenerate the list *and* assert each entry's visibility still matches the section it sits in.
