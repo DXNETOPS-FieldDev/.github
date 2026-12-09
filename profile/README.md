@@ -66,9 +66,11 @@ install it, and how to configure it against your environment — App Views ship 
 deployable zip, the Grafana repositories ship importable dashboard JSON plus a deployment
 script.
 
-**Check the `LICENSE` file before you reuse anything.** This page does not itself grant
-any usage rights, and the terms differ between repositories. If a repository you need is
-missing a license, open an issue on it and we will clarify the terms.
+**The five dashboard packs are released under the MIT License.** Every pack's repository carries
+a `LICENSE` file, and every dashboard in a pack is tagged with its pack name in Grafana. For any
+other repository, check its `LICENSE` file before you reuse anything: this page does not itself
+grant usage rights. If a repository you need is missing a license, open an issue on it and we will
+clarify the terms.
 
 **Questions, bugs, or a request?** Open an issue on the relevant repository — that is the
 fastest way to reach the people who built it.
