@@ -44,7 +44,7 @@ services — no separate backend to stand up.
 |---|---|
 | **[Device‑Geo‑Editor](https://github.com/DXNETOPS-FieldDev/Device-Geo-Editor)** | View and edit the geographic coordinates of managed devices from inside the Portal — address geocoding, a draggable map pin, and a one-click write back to the DA REST API. |
 | **[ThresholdReport](https://github.com/DXNETOPS-FieldDev/ThresholdReport)** | A searchable view of every DX NetOps Portal threshold profile, its event rules, and the devices each rule applies to — including rules whose devices have no polled items, which the standard DA UI does not surface. CSV export. |
-| **[WeatherMap](https://github.com/DXNETOPS-FieldDev/WeatherMap)** | Puts the network on a map — devices, SD-WAN tunnels, AppNeta paths, Spectrum alarms, weather and power-grid events in one geographic view, so an operator can see *where* something is going wrong at a glance. |
+| **[WeatherMap](https://github.com/DXNETOPS-FieldDev/WeatherMap)** | Puts the network on a map — devices, SD-WAN tunnels, AppNeta paths, DX NetOps Spectrum alarms, weather and power-grid events in one geographic view, so an operator can see *where* something is going wrong at a glance. |
 
 ### Integrations & connectors
 
@@ -52,7 +52,7 @@ Software that moves data or alarms between NetOps products and other platforms.
 
 | Project | What it does |
 |---|---|
-| **[appneta‑ia‑bridge](https://github.com/DXNETOPS-FieldDev/appneta-ia-bridge)** | Bridges AppNeta Intelligent Alarms into Spectrum/Smarts as SNMP traps. |
+| **[appneta‑ia‑bridge](https://github.com/DXNETOPS-FieldDev/appneta-ia-bridge)** | Bridges AppNeta Intelligent Alarms into DX NetOps Spectrum/Smarts as SNMP traps. |
 | **[generate‑connector‑cli](https://github.com/DXNETOPS-FieldDev/generate-connector-cli)** | Generates AppNeta alarm connector JSON from a TOML configuration file. |
 | **[generate‑connector‑gui](https://github.com/DXNETOPS-FieldDev/generate-connector-gui)** | A browser-based generator for AppNeta alarm connectors, packaged as a Docker container. |
 
