@@ -28,8 +28,8 @@ Importable Grafana dashboards you install against a NetOps data source.
 
 | Project | What it does |
 |---|---|
-| **[dashboard‑flow‑1‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-flow-1-pack)** | First-generation flow and conversation dashboards (superseded by [dashboard-flow-pack](https://github.com/DXNETOPS-FieldDev/dashboard-flow-pack)) for DX NetOps Performance Center, queried live through PC's OData4 API with no ingestion or caching layer in between. |
 | **[dashboard‑flow‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-flow-pack)** | NetFlow/IPFIX traffic analysis dashboards for DX NetOps Performance Center flow data, queried live through its OData4 API via the Infinity datasource. |
+| **[dashboard‑flow1‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-flow1-pack)** | First-generation flow and conversation dashboards (superseded by [dashboard-flow-pack](https://github.com/DXNETOPS-FieldDev/dashboard-flow-pack)) for DX NetOps Performance Center, queried live through PC's OData4 API with no ingestion or caching layer in between. |
 | **[dashboard‑flow2‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-flow2-pack)** | NetFlow/IPFIX conversation and protocol dashboards for Performance Center flow data (OData4) — overview, conversations, conversation detail, group conversations, and top protocols by interface group. |
 | **[dashboard‑ncm‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-ncm-pack)** | Network Configuration Management dashboards for DX NetOps NCM — compliance, devices, events, jobs, policies, standards and tests — queried live from the NCM REST API. |
 | **[dashboard‑spectrum‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-spectrum-pack)** | Operational reports for DX NetOps Spectrum — alarms, availability and outages, events, assets and ports, services — queried live from the Spectrum reporting MySQL database. |
