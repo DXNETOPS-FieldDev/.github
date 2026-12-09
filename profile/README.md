@@ -7,7 +7,7 @@
 <p align="center">
   Enhancements and customizations for <strong>DX NetOps</strong>, built by the Broadcom field team —
   <br />
-  dashboard packs, Performance Center App Views, and integrations &amp; connectors.
+  dashboard packs, NetOps Portal App Views, and integrations &amp; connectors.
 </p>
 
 <p align="center">
@@ -35,9 +35,9 @@ Importable Grafana dashboards you install against a NetOps data source.
 | **[dashboard‑spectrum‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-spectrum-pack)** | The CABI Operational Reports for DX NetOps Spectrum, rebuilt as Grafana dashboards — alarm log, alarm activity by user, alarm count trend and more, with a per-report import guide and a catalog of screenshots. |
 | **[dashboard‑wan‑performance‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-wan-performance-pack)** | WAN performance dashboards for DX NetOps — is a site down or slow, which sites lose packets and what is on those links, top device bandwidth, and an SD-WAN router deep dive. Queried live from Performance Center OData4 (Site Health also reads AppNeta). |
 
-### App Views (Performance Center)
+### App Views (NetOps Portal)
 
-Interactive apps that run inside the NetOps Performance Center portal and use its own
+Interactive apps that run inside the NetOps Portal and use its own
 services — no separate backend to stand up.
 
 | Project | What it does |
