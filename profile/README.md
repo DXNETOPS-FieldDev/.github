@@ -43,7 +43,7 @@ services — no separate backend to stand up.
 | Project | What it does |
 |---|---|
 | **[Device‑Geo‑Editor](https://github.com/DXNETOPS-FieldDev/Device-Geo-Editor)** | View and edit the geographic coordinates of managed devices from inside the Portal — address geocoding, a draggable map pin, and a one-click write back to the DA REST API. |
-| **[ThresholdReport](https://github.com/DXNETOPS-FieldDev/ThresholdReport)** | A searchable view of every DX NetOps Performance Management threshold profile, its event rules, and the devices each rule applies to — including rules whose devices have no polled items, which the standard DA UI does not surface. CSV export. |
+| **[ThresholdReport](https://github.com/DXNETOPS-FieldDev/ThresholdReport)** | A searchable view of every DX NetOps Portal threshold profile, its event rules, and the devices each rule applies to — including rules whose devices have no polled items, which the standard DA UI does not surface. CSV export. |
 | **[WeatherMap](https://github.com/DXNETOPS-FieldDev/WeatherMap)** | Puts the network on a map — devices, SD-WAN tunnels, AppNeta paths, Spectrum alarms, weather and power-grid events in one geographic view, so an operator can see *where* something is going wrong at a glance. |
 
 ### Integrations & connectors
