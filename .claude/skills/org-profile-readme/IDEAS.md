@@ -17,7 +17,7 @@ Brainstormed while building the current page (2026-09-09). Pick one up, edit `pr
 
 ## Raised 2026-09-10, needs an owner outside this repo
 
-- [~] **Licensing — partly resolved 2026-12-09:** the five dashboard packs are MIT (LICENSE in each repo; GitHub reads it as `NOASSERTION` because of the file header, so the license badge may not show). **Still open for the rest:** `WeatherMap` and `ThresholdReport` have a `LICENSE` file that GitHub reads as `NOASSERTION`; `grafana-operational-reports`, `grafana-netops-flow-reports` and `Device-Geo-Editor` have **no `LICENSE` at all**, which means default copyright — a customer who clones them has no granted rights. The profile page is written to avoid asserting any usage rights, so it is accurate today, but "public" is currently doing work that only a license can do. **This is an IP decision, not a README change** — it needs whoever owns that at Broadcom.
+- [~] **Licensing — partly resolved 2026-12-09:** the five dashboard packs are MIT (plain MIT `LICENSE` in each repo; GitHub detects "mit" for all five as of the folder-naming round). **Still open for the rest:** `WeatherMap` and `ThresholdReport` have a `LICENSE` file that GitHub reads as `NOASSERTION`; `grafana-operational-reports`, `grafana-netops-flow-reports` and `Device-Geo-Editor` have **no `LICENSE` at all**, which means default copyright — a customer who clones them has no granted rights. The profile page is written to avoid asserting any usage rights, so it is accurate today, but "public" is currently doing work that only a license can do. **This is an IP decision, not a README change** — it needs whoever owns that at Broadcom.
 
 ## Non-README levers (don't require editing this file)
 

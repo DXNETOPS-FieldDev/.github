@@ -67,7 +67,7 @@ deployable zip, the Grafana repositories ship importable dashboard JSON plus a d
 script.
 
 **The five dashboard packs are released under the MIT License.** Every pack's repository carries
-a `LICENSE` file, and every dashboard in a pack is tagged with its pack name in Grafana. For any
+a `LICENSE` file, and every dashboard in a pack is tagged with its pack name in Grafana, and each pack's top-level Grafana folder ends in "(Pack)", for example "NetOps Flow (Pack)". For any
 other repository, check its `LICENSE` file before you reuse anything: this page does not itself
 grant usage rights. If a repository you need is missing a license, open an issue on it and we will
 clarify the terms.
