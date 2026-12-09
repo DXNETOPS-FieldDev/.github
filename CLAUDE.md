@@ -9,18 +9,15 @@ Edit procedure and gotchas: `.claude/skills/org-profile-readme/SKILL.md`.
 
 ## Product naming convention
 
-In any text we write — page copy, descriptions, docs, messages — use these product names. `*` is a wildcard for whatever follows.
+In any text we write — page copy, descriptions, docs, messages — use these product names:
 
-| Write this... | ...as this |
+| Write this | As this |
 |---|---|
-| `Spectrum *` | `DX NetOps Spectrum *` |
-| `Performance Center *` | `DX NetOps Portal *` |
-| `Spectrum NCM *` | `DX NetOps NCM *` |
+| Spectrum | DX NetOps Spectrum |
+| Performance Center | DX NetOps Portal |
+| NCM | DX NetOps NCM |
 
-Rules:
-- **Most specific match wins.** `Spectrum NCM *` matches both rule 1 and rule 3; rule 3 applies, so it becomes `DX NetOps NCM *`, never `DX NetOps Spectrum NCM *`.
-- Don't double-prefix: text that already says `DX NetOps Spectrum` stays as is.
-- This governs **display names in prose**. Don't rewrite code identifiers, URLs, repo names, API paths, or OData entity names that happen to contain the old product name.
-- "NetOps Portal" is the short form once `DX NetOps Portal` has been established in the same sentence or table.
+- Don't double-prefix: text that already says `DX NetOps Spectrum` (or `DX NetOps NCM`) stays as is.
+- This governs display names in prose. Don't rewrite code identifiers, URLs, repo names, API paths, or OData entity names that contain the old product name.
 
-This same convention is kept in the netops-dashboard-studio and netops-dashboard-factory repos. If you change it here, change it there.
+This convention is also published on the team Confluence page (draft: `.github-private/confluence/overview.md`) and kept in the netops-dashboard-studio and netops-dashboard-factory repos. If you change it here, change it there.
