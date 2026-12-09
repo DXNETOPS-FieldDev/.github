@@ -28,12 +28,12 @@ Importable Grafana dashboards you install against a NetOps data source.
 
 | Project | What it does |
 |---|---|
-| **[dashboard‑flow‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-flow-pack)** | NetFlow/IPFIX traffic analysis dashboards for DX NetOps Performance Center flow data, queried live through its OData4 API via the Infinity datasource. |
-| **[dashboard‑flow1‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-flow1-pack)** | First-generation flow and conversation dashboards (superseded by [dashboard-flow-pack](https://github.com/DXNETOPS-FieldDev/dashboard-flow-pack)) for DX NetOps Performance Center, queried live through PC's OData4 API with no ingestion or caching layer in between. |
-| **[dashboard‑flow2‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-flow2-pack)** | NetFlow/IPFIX conversation and protocol dashboards for Performance Center flow data (OData4) — overview, conversations, conversation detail, group conversations, and top protocols by interface group. |
+| **[dashboard‑flow‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-flow-pack)** | NetFlow/IPFIX traffic analysis dashboards for DX NetOps Portal flow data, queried live through its OData4 API via the Infinity datasource. |
+| **[dashboard‑flow1‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-flow1-pack)** | First-generation flow and conversation dashboards (superseded by [dashboard-flow-pack](https://github.com/DXNETOPS-FieldDev/dashboard-flow-pack)) for the DX NetOps Portal, queried live through its OData4 API with no ingestion or caching layer in between. |
+| **[dashboard‑flow2‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-flow2-pack)** | NetFlow/IPFIX conversation and protocol dashboards for NetOps Portal flow data (OData4) — overview, conversations, conversation detail, group conversations, and top protocols by interface group. |
 | **[dashboard‑ncm‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-ncm-pack)** | Network Configuration Management dashboards for DX NetOps NCM — compliance, devices, events, jobs, policies, standards and tests — queried live from the NCM REST API. |
 | **[dashboard‑spectrum‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-spectrum-pack)** | The CABI Operational Reports for DX NetOps Spectrum, rebuilt as Grafana dashboards — alarm log, alarm activity by user, alarm count trend and more, with a per-report import guide and a catalog of screenshots. |
-| **[dashboard‑wan‑performance‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-wan-performance-pack)** | WAN performance dashboards for DX NetOps — is a site down or slow, which sites lose packets and what is on those links, top device bandwidth, and an SD-WAN router deep dive. Queried live from Performance Center OData4 (Site Health also reads AppNeta). |
+| **[dashboard‑wan‑performance‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-wan-performance-pack)** | WAN performance dashboards for DX NetOps — is a site down or slow, which sites lose packets and what is on those links, top device bandwidth, and an SD-WAN router deep dive. Queried live from NetOps Portal OData4 (Site Health also reads AppNeta). |
 
 ### App Views (NetOps Portal)
 
