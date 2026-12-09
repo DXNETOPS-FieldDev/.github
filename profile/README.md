@@ -34,7 +34,6 @@ Importable Grafana dashboards you install against a NetOps data source.
 | **[dashboard‑ncm‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-ncm-pack)** | Network Configuration Management dashboards for DX NetOps NCM — compliance, devices, events, jobs, policies, standards and tests — queried live from the NCM REST API. |
 | **[dashboard‑spectrum‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-spectrum-pack)** | The CABI Operational Reports for DX NetOps Spectrum, rebuilt as Grafana dashboards — alarm log, alarm activity by user, alarm count trend and more, with a per-report import guide and a catalog of screenshots. |
 | **[dashboard‑wan‑performance‑pack](https://github.com/DXNETOPS-FieldDev/dashboard-wan-performance-pack)** | WAN performance dashboards for DX NetOps — is a site down or slow, which sites lose packets and what is on those links, top device bandwidth, and an SD-WAN router deep dive. Queried live from Performance Center OData4 (Site Health also reads AppNeta). |
-| **[grafana‑operational‑reports](https://github.com/DXNETOPS-FieldDev/grafana-operational-reports)** | The CABI Operational Reports for DX NetOps Spectrum, rebuilt as Grafana dashboards — alarm log, alarm activity by user, alarm count trend and more, with a per-report import guide and a catalog of screenshots. |
 
 ### App Views (Performance Center)
 
