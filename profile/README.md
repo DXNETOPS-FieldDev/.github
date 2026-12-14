@@ -56,6 +56,7 @@ Software that moves data or alarms between NetOps products and other platforms.
 | **[generate‑connector‑cli](https://github.com/DXNETOPS-FieldDev/generate-connector-cli)** | Generates AppNeta alarm connector JSON from a TOML configuration file. |
 | **[generate‑connector‑gui](https://github.com/DXNETOPS-FieldDev/generate-connector-gui)** | A browser-based generator for AppNeta alarm connectors, packaged as a Docker container. |
 | **[NCM‑Netops‑Alarm‑Integration](https://github.com/DXNETOPS-FieldDev/NCM-Netops-Alarm-Integration)** | Sends DX NetOps NCM events to DX NetOps Spectrum as SNMP traps and turns them into events and alarms — NCM's SNMP integration module plus an out-of-sync trap agent on the NCM side, and event, probable-cause and correlation configuration on the Spectrum side. |
+| **[Netops‑NCM‑Credential‑Export](https://github.com/DXNETOPS-FieldDev/Netops-NCM-Credential-Export)** | Extracts the SSH credentials DX NetOps NCM uses to log in to managed devices, decrypts them, and writes a deduplicated list that is encrypted by default. Runs on the DX NetOps Spectrum OneClick server. |
 
 ---
 
