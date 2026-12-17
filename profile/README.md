@@ -57,6 +57,15 @@ Software that moves data or alarms between NetOps products and other platforms.
 | **[generate‑connector‑gui](https://github.com/DXNETOPS-FieldDev/generate-connector-gui)** | A browser-based generator for AppNeta alarm connectors, packaged as a Docker container. |
 | **[NCM‑Netops‑Alarm‑Integration](https://github.com/DXNETOPS-FieldDev/NCM-Netops-Alarm-Integration)** | Sends DX NetOps NCM events to DX NetOps Spectrum as SNMP traps and turns them into events and alarms — NCM's SNMP integration module plus an out-of-sync trap agent on the NCM side, and event, probable-cause and correlation configuration on the Spectrum side. |
 | **[Netops‑NCM‑Credential‑Export](https://github.com/DXNETOPS-FieldDev/Netops-NCM-Credential-Export)** | Extracts the SSH credentials DX NetOps NCM uses to log in to managed devices, decrypts them, and writes a deduplicated list that is encrypted by default. Runs on the DX NetOps Spectrum OneClick server. |
+| **[vcf‑mgmt‑pack‑network‑observability](https://github.com/DXNETOPS-FieldDev/vcf-mgmt-pack-network-observability)** | Brings AppNeta network path health, performance and alerts into VMware Cloud Foundation (VCF) Operations as a management pack. Preview release; DX NetOps data follows in a later phase. |
+
+### Tools & utilities
+
+Standalone tools that support working with NetOps.
+
+| Project | What it does |
+|---|---|
+| **[portal‑dashboard‑mgr](https://github.com/DXNETOPS-FieldDev/portal-dashboard-mgr)** | A browser tool for exporting dashboards from one DX NetOps Portal server and importing them into another, with batch export and import, per-dashboard status and retry, and a test import that checks for collisions before anything changes. |
 
 ---
 
