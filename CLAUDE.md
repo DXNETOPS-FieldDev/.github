@@ -5,7 +5,7 @@ This folder manages two GitHub org overview pages:
 - `profile/README.md` — the **public** page (repo: `DXNETOPS-FieldDev/.github`, this repo)
 - `.github-private/profile/README.md` — the **member-only** page (repo: `DXNETOPS-FieldDev/.github-private`, a separate nested clone that the outer repo ignores via `.git/info/exclude`)
 
-Edit procedure and gotchas: `.claude/skills/org-profile-readme/SKILL.md`.
+Edit procedure, conventions and gotchas: `.claude/skills/org-profile-readme/SKILL.md` (public page) and `.github-private/CLAUDE.md` (member page and the Confluence sync).
 
 ## Product naming convention
 

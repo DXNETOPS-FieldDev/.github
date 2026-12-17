@@ -24,4 +24,6 @@ Don't hand-edit blind — read the skill first:
 
 If you're using Claude Code, it picks up that skill automatically once you're in this repo — just ask it to change the org overview page.
 
+There is also a member-only page in the private `DXNETOPS-FieldDev/.github-private` repo. Its `CLAUDE.md` explains that page and the Confluence sync.
+
 Quick version: edit [`profile/README.md`](profile/README.md) (images go in `profile/images/`), commit, push to `main`. Changes to the public org page usually show up within a few minutes.
