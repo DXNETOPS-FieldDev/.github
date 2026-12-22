@@ -69,6 +69,8 @@ gh release list -R DXNETOPS-FieldDev/<repo> --limit 2
 - Then run `scripts/check-profile-links.sh`. It fails if a linked repo is not public or a public repo is not listed. A weekly GitHub Action runs the same check.
 - Update the member page and the Confluence draft in the private repo too (see its `CLAUDE.md`).
 
+**Fast path:** the `sync-org-pages` skill (`/sync-org-pages`) runs this whole routine, including the member page and Confluence, starting with `scripts/org-drift-report.py`.
+
 ## Public page conventions
 
 - **Categories (tables, in this order):** Dashboard packs; App Views (NetOps Portal); Integrations & connectors; Tools & utilities. They follow the leadership report categories. Every repo belongs to exactly one.
